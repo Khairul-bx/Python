@@ -1,0 +1,25 @@
+{
+    "Problem_2_person": {
+        "keys": [
+            "name",
+            "age",
+            "job"
+        ],
+        "values": [
+            "Karim",
+            35,
+            "Developer"
+        ],
+        "items": {
+            "name": "Karim",
+            "age": 35,
+            "job": "Developer"
+        }
+    },
+    "problem_1_student": {
+        "name": "khairul",
+        "age": 24,
+        "skill": "python",
+        "city": "Dhaka"
+    }
+}
